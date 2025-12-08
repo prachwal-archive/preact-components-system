@@ -89,8 +89,8 @@
   },
   "dependencies": {
     "clsx": "^2.1.1",
-    "lucide-preact": "^0.552.0",
-    "preact": "^10.27.2"
+    "lucide-preact": "^0.556.0",
+    "preact": "^10.28.0"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^4.1.2",
